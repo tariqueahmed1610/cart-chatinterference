@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Exercises</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Interactive Web Exercises</h1>
+
+        <section class="exercise" id="exercise1">
+            <h2>Add to Cart System</h2>
+            <div class="products">
+                <div class="product">
+                    <span>Product A - $10</span>
+                    <button onclick="addToCart('Product A', 10)">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <span>Product B - $15</span>
+                    <button onclick="addToCart('Product B', 15)">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <span>Product C - $20</span>
+                    <button onclick="addToCart('Product C', 20)">Add to Cart</button>
+                </div>
+            </div>
+            <table id="cart-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Total</th>
+                        <th>Remove</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+            <p id="cart-total">Total: $0</p>
+        </section>
+
+        <section class="exercise" id="exercise2">
+            <h2>Chat App Interface</h2>
+            <div id="chat-box"></div>
+            <input type="text" id="chat-input" placeholder="Type a message">
+            <button onclick="sendMessage()">Send</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
